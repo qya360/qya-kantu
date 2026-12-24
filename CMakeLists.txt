@@ -36,7 +36,7 @@ target_link_libraries(qya_kantu_view PUBLIC ${QYA_KANTU_UI_LIBS})
 qya_kantu_dll(qya_kantu_shell "QYaKantu.Shell" "${CMAKE_CURRENT_SOURCE_DIR}/app/kantu_host.cpp")
 target_link_libraries(qya_kantu_shell PUBLIC qya_kantu_view ${QYA_KANTU_UI_LIBS} PRIVATE ${QYA_KANTU_WIN_LIBS})
 
-set(QYA_APP_ICON "${CMAKE_CURRENT_SOURCE_DIR}/resources/qya-view.ico")
+set(QYA_APP_ICON "${CMAKE_CURRENT_SOURCE_DIR}/resources/qya-view-plate.ico")
 configure_file("${CMAKE_CURRENT_SOURCE_DIR}/resources/app.rc.in" "${CMAKE_BINARY_DIR}/resources/app.rc" @ONLY)
 set(QYA_APP_RC "${CMAKE_BINARY_DIR}/resources/app.rc")
 add_executable(qya_kantu WIN32 "${CMAKE_CURRENT_SOURCE_DIR}/app/main.cpp" "${QYA_APP_RC}")
