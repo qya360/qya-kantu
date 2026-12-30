@@ -22,7 +22,7 @@ endif()
 set(QYA_KANTU_UI_LIBS
     qya_ui_base qya_ui_theme qya_ui_render qya_ui_layout qya_ui_window qya_ui_controls qya_ui_ext
 )
-set(QYA_KANTU_WIN_LIBS user32 gdi32 gdiplus imm32 comdlg32 shlwapi dwmapi shell32)
+set(QYA_KANTU_WIN_LIBS user32 gdi32 gdiplus imm32 comdlg32 shlwapi dwmapi shell32 comctl32 ole32 advapi32 bcrypt)
 
 function(qya_kantu_dll target output_name)
     add_library(${target} SHARED ${ARGN})
